@@ -1,0 +1,8 @@
+{
+  "name": "The Tiebreaker",
+  "description": "Інтелектуальний простір для зваженого прийняття рішень: аналіз «за» і «проти», порівняльна матриця та SWOT-розбір.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
